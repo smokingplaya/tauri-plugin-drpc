@@ -1,0 +1,17 @@
+[package]
+name = "tauri-plugin-drpc"
+version = "0.1.0"
+authors = [ "You" ]
+description = ""
+edition = "2024"
+rust-version = "1.92"
+exclude = ["/examples", "/dist-js", "/guest-js", "/node_modules"]
+links = "tauri-plugin-drpc"
+
+[dependencies]
+tauri = { version = "2.13.1" }
+serde = "1.0"
+thiserror = "2"
+
+[build-dependencies]
+tauri-plugin = { version = "2.8.1", features = ["build"] }
